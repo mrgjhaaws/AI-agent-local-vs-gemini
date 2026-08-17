@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+  # Add other services here, e.g. a vector DB:
+  # chromadb:
+  #   image: chromadb/chroma
+  #   ports:
+  #     - "8000:8000"

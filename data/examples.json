@@ -1,0 +1,13 @@
+{
+  "examples": [
+    {
+      "input": "What is 15% of 240?",
+      "expected_tool": "calculator",
+      "expected_output": "36"
+    },
+    {
+      "input": "What's the weather in Austin?",
+      "expected_tool": "weather"
+    }
+  ]
+}
